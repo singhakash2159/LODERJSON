@@ -1,0 +1,10 @@
+{
+    "gamesList": [
+      {
+        "title": "PUBG INDIA",
+        "package": "com.pubg.imobile",
+        "version": "4.0.0",
+        "status": "Safe"
+      }
+  ]
+}
